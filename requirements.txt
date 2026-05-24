@@ -1,0 +1,10 @@
+scikit-learn>=1.4.0
+pandas
+numpy
+seaborn
+matplotlib
+joblib
+streamlit
+nbformat
+nbconvert
+ipykernel
